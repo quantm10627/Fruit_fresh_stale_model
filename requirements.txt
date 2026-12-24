@@ -1,0 +1,29 @@
+# Đồ án CS115 - Phân loại trái cây/rau củ tươi-hỏng (CNN + Backpropagation + Grad-CAM)
+# Đã kiểm thử: Windows 11, Python 3.14.7, RTX 3050 6GB Laptop, driver 572.16 (CUDA 12.8)
+#
+# Cài đặt:  python -m pip install -r requirements.txt
+
+# --- PyTorch bản CUDA 12.8 (máy không có GPU NVIDIA vẫn chạy được, tự chuyển sang CPU) ---
+# Không dùng wheel cu130 với driver 572.16: driver này chỉ hỗ trợ tối đa CUDA 12.8.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+
+# --- Xử lý dữ liệu, ảnh & đánh giá ---
+numpy>=2.0
+pandas>=2.2,<3
+scikit-learn>=1.6.1
+scipy>=1.13
+psutil>=5.9
+pillow>=11.0
+opencv-python>=4.10
+
+# --- Biểu đồ & tiến trình ---
+matplotlib>=3.9
+seaborn>=0.13.2
+tqdm>=4.66
+
+# --- Jupyter ---
+notebook>=7.2
+ipykernel>=6.29
+jinja2>=3.1
